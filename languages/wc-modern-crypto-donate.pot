@@ -5,13 +5,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WC Modern Crypto Donate 1.1.0\n"
-"POT-Creation-Date: 2026-12-29 18:00+0000\n"
+"POT-Creation-Date: 2026-12-29 20:30+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-
-msgid "Support this module"
-msgstr ""
 
 msgid "Donations & Crypto"
 msgstr ""
@@ -95,9 +92,6 @@ msgstr ""
 msgid "QR"
 msgstr ""
 
-msgid "Wallet QR Code"
-msgstr ""
-
 msgid "Appearance"
 msgstr ""
 
@@ -137,40 +131,37 @@ msgstr ""
 msgid "Button image preview"
 msgstr ""
 
-msgid "Modal & Button Colors"
+msgid "Popup Visual Guide & Colors"
 msgstr ""
 
-msgid "Modal header background"
+msgid "Popup Background & Text"
 msgstr ""
 
-msgid "Modal header text"
+msgid "Card / Active"
 msgstr ""
 
-msgid "Modal background"
+msgid "Pay Button"
 msgstr ""
 
-msgid "Modal text"
+msgid "Popup Top Title Bar (Header)"
 msgstr ""
 
-msgid "Button background"
+msgid "Popup Main Window (Body)"
 msgstr ""
 
-msgid "Button text"
+msgid "Active Tab & Selected Amount"
 msgstr ""
 
-msgid "Payment button background"
+msgid "Final \"Pay with Card\" Button"
 msgstr ""
 
-msgid "Payment button text"
+msgid "Background"
 msgstr ""
 
-msgid "Hover"
+msgid "Text"
 msgstr ""
 
-msgid "Focus"
-msgstr ""
-
-msgid "Normal"
+msgid "Hover Bg"
 msgstr ""
 
 msgid "WooCommerce Card Gateway & Amounts"
