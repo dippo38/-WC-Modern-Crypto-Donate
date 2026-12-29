@@ -1,0 +1,56 @@
+/*!
+ * WC Modern Crypto Donate v1.1.0
+ * Copyright (C) 2026 DIPPO
+ * License: GPL-3.0-or-later (https://gnu.org)
+ */
+ 
+.wcmd-admin-wrap { max-width: 1140px; margin: 20px 20px 40px 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; }
+.wcmd-admin-header { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px 26px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04); }
+.wcmd-admin-header h1 { margin: 0 0 4px; font-size: 21px; font-weight: 800; color: #0f172a; }
+.wcmd-admin-header p { margin: 0; color: #64748b; font-size: 13.5px; }
+.wcmd-badge-ver { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 12.5px; }
+.wcmd-admin-tabs { display: flex; gap: 8px; margin-bottom: 18px; }
+.wcmd-tab-pill { background: #ffffff; border: 1px solid #cbd5e1; color: #334155; padding: 9px 18px; border-radius: 999px; font-weight: 600; font-size: 13.5px; cursor: pointer; transition: all .15s ease; }
+.wcmd-tab-pill:hover { border-color: #2563eb; color: #2563eb; }
+.wcmd-tab-pill.nav-tab-active { background: #2563eb; border-color: #2563eb; color: #ffffff; box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25); }
+
+.wcmd-saas-card, .wcmd-about-hero { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04); }
+.wcmd-saas-card h2, .wcmd-saas-card h3 { margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #0f172a; border-bottom: 1px solid #f1f5f9; padding-bottom: 10px; }
+
+/* Aperçu bouton doré */
+.wcmd-default-preview-box { background: #f8fafc; border: 1.5px dashed #cbd5e1; border-radius: 12px; padding: 16px 20px; margin-bottom: 16px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.wcmd-preview-caption { font-size: 13.5px; font-weight: 700; color: #334155; }
+.wcmd-svg-donate-badge { display: inline-flex; align-items: center; gap: 10px; padding: 9px 20px 9px 11px; border-radius: 999px; background: radial-gradient(circle at center, #fefce8 0%, #fef08a 60%, #facc15 100%); border: 2px solid #eab308; box-shadow: 0 4px 12px rgba(234, 179, 8, 0.3); color: #713f12; font-weight: 800; font-size: 14.5px; }
+
+/* Schéma visuel de la popup pour les couleurs */
+.wcmd-color-layout { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 24px; align-items: start; }
+.wcmd-mockup-card { border: 1.5px solid #cbd5e1; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08); background: #fff; }
+.wcmd-mockup-head { background: #f8fafc; padding: 12px 14px; border-bottom: 1px solid #e2e8f0; font-weight: 800; font-size: 13px; display: flex; justify-content: space-between; align-items: center; }
+.wcmd-mockup-body { padding: 14px; font-size: 12.5px; }
+.wcmd-mockup-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+.wcmd-mockup-tab-active { flex: 1; background: #2563eb; color: #fff; padding: 6px 8px; border-radius: 7px; font-weight: 700; text-align: center; }
+.wcmd-mockup-tab-idle { flex: 1; background: #f1f5f9; color: #475569; padding: 6px 8px; border-radius: 7px; text-align: center; }
+.wcmd-mockup-input { border: 1px solid #cbd5e1; border-radius: 7px; padding: 7px 10px; color: #64748b; margin-bottom: 10px; background: #fff; }
+.wcmd-mockup-pay { background: #2563eb; color: #fff; padding: 9px; border-radius: 8px; font-weight: 700; text-align: center; }
+.wcmd-zone-pin { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: #0f172a; color: #fff; font-size: 11px; font-weight: 800; margin-right: 6px; }
+.wcmd-color-item { display: inline-flex; align-items: center; gap: 6px; margin: 0 14px 8px 0; }
+.wcmd-admin-coin-label { display: inline-flex; align-items: center; gap: 10px; }
+
+/* Onglet About avec bordure et alignement identique à dippo-doc */
+.wcmd-about-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid #f1f5f9; }
+.wcmd-brand-box { display: flex; align-items: center; gap: 14px; }
+.wcmd-brand-name { font-size: 22px; font-weight: 900; color: #0f172a; letter-spacing: 0.5px; line-height: 1.1; }
+.wcmd-brand-sub { font-size: 11px; font-weight: 700; color: #2563eb; letter-spacing: 1.2px; text-transform: uppercase; margin-top: 3px; }
+.wcmd-version-box { text-align: right; }
+.wcmd-version-pill { display: inline-block; background: #eff6ff; color: #1d4ed8; font-weight: 700; font-size: 13px; padding: 5px 14px; border-radius: 999px; border: 1px solid #bfdbfe; }
+.wcmd-version-pill-sm { font-size: 12px; padding: 3px 10px; }
+.wcmd-version-meta { font-size: 12px; color: #64748b; margin-top: 6px; }
+.wcmd-about-body { padding-top: 18px; }
+.wcmd-about-body h2 { margin: 0 0 8px; font-size: 18px; font-weight: 800; color: #0f172a; border: none; padding: 0; }
+.wcmd-about-body p { margin: 0 0 14px; color: #475569; font-size: 14px; line-height: 1.6; }
+.wcmd-publisher-line { font-size: 13px; color: #334155; }
+.wcmd-about-col-label { width: 280px; }
+.wcmd-about-col-ver { width: 160px; }
+.wcmd-about-date { display: block; color: #64748b; margin-top: 4px; }
+.wcmd-about-list { margin: 0; padding-left: 18px; }
+@media (max-width: 860px) { .wcmd-color-layout { grid-template-columns: 1fr; } }

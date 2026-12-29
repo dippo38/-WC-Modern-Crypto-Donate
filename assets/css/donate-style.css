@@ -1,0 +1,47 @@
+/*!
+ * WC Modern Crypto Donate v1.1.0
+ * Copyright (C) 2026 DIPPO
+ * License: GPL-3.0-or-later (https://gnu.org)
+ */
+
+:root { --wcmd-theme-color: #2563eb; --wcmd-theme-contrast: #ffffff; --wcmd-header-bg: #ffffff; --wcmd-header-text: #0f172a; --wcmd-modal-bg: #ffffff; --wcmd-modal-text: #0f172a; }
+.wcmd-product-donate-wrapper { margin-top: 14px; }
+.wcmd-trigger-btn { cursor: pointer; border: none !important; background: none !important; padding: 0 !important; display: inline-flex; align-items: center; transition: transform .15s ease; }
+.wcmd-trigger-btn:hover { transform: translateY(-1px); }
+.wcmd-trigger-btn img { display: block; max-width: 100%; height: auto; border-radius: 10px; }
+
+/* Bouton SVG doré/jaune radial par défaut */
+.wcmd-svg-donate-badge { display: inline-flex; align-items: center; gap: 10px; padding: 9px 20px 9px 11px; border-radius: 999px; background: radial-gradient(circle at center, #fefce8 0%, #fef08a 60%, #facc15 100%); border: 2px solid #eab308; box-shadow: 0 4px 14px rgba(234, 179, 8, 0.32), inset 0 0 10px rgba(254, 249, 195, 0.9); color: #713f12; font-weight: 800; font-size: 14.5px; letter-spacing: 0.2px; }
+.wcmd-trigger-btn:hover .wcmd-svg-donate-badge { box-shadow: 0 6px 18px rgba(234, 179, 8, 0.45), inset 0 0 12px #ffffff; }
+
+/* Modale moderne SaaS */
+.wcmd-overlay { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(4px); z-index: 99999; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.wcmd-box { background: var(--wcmd-modal-bg); color: var(--wcmd-modal-text); border-radius: 18px; width: 100%; max-width: 440px; box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25); overflow: hidden; border: 1px solid #e2e8f0; }
+.wcmd-box-head { display: flex; justify-content: space-between; align-items: center; background: var(--wcmd-header-bg); color: var(--wcmd-header-text); padding: 18px 22px; border-bottom: 1px solid #f1f5f9; }
+.wcmd-box-head h3 { margin: 0; font-size: 18px; font-weight: 800; color: var(--wcmd-header-text); }
+.wcmd-close { font-size: 24px; cursor: pointer; color: #64748b !important; background: none !important; border: none !important; padding: 0; line-height: 1; }
+.wcmd-box-body { padding: 20px 22px 24px; }
+
+.wcmd-tabs { display: flex; gap: 6px; background: #f1f5f9; padding: 4px; border-radius: 12px; margin-bottom: 16px; }
+.wcmd-tabs button { flex: 1; padding: 9px 12px; border: none !important; background: transparent !important; color: #475569 !important; cursor: pointer; border-radius: 9px; font-weight: 700; font-size: 14px; }
+.wcmd-tabs button.active { background: var(--wcmd-button-bg, var(--wcmd-theme-color)) !important; color: var(--wcmd-button-text, #fff) !important; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12); }
+
+.wcmd-presets { display: flex; gap: 8px; margin-bottom: 12px; }
+.wcmd-preset-btn { flex: 1; padding: 9px; border: 1.5px solid #cbd5e1 !important; background: #ffffff !important; color: #0f172a !important; cursor: pointer; border-radius: 10px; font-weight: 700; font-size: 14px; }
+.wcmd-preset-btn.active, .wcmd-preset-btn:hover { border-color: var(--wcmd-button-bg, var(--wcmd-theme-color)) !important; background: #eff6ff !important; color: var(--wcmd-button-bg, var(--wcmd-theme-color)) !important; }
+
+.wcmd-input-row { display: flex; gap: 8px; align-items: center; margin-bottom: 14px; }
+.wcmd-input-row input, #wcmd-email { width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 14.5px; border: 1.5px solid #cbd5e1; border-radius: 10px; color: #0f172a; background: #ffffff; }
+#wcmd-email { margin: 4px 0 12px; }
+#wcmd-pay-card { width: 100%; padding: 12px; background: var(--wcmd-pay-bg, var(--wcmd-theme-color)) !important; color: var(--wcmd-pay-text, #fff) !important; border: none !important; border-radius: 10px; cursor: pointer; font-weight: 700; font-size: 15px; }
+#wcmd-pay-card:hover { background: var(--wcmd-pay-hover-bg, #1d4ed8) !important; }
+
+.wcmd-coin { display: flex; gap: 8px; align-items: center; background: #f8fafc; border: 1px solid #e2e8f0; padding: 8px 10px; border-radius: 10px; margin-bottom: 8px; }
+.wcmd-coin-badge { display: inline-flex; align-items: center; gap: 6px; min-width: 76px; font-size: 13px; color: #0f172a; }
+.wcmd-coin input { flex: 1; padding: 6px 8px; font-size: 12.5px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #334155; }
+.wcmd-copy, .wcmd-qr-btn { padding: 6px 10px !important; border-radius: 7px !important; border: 1px solid #cbd5e1 !important; background: #ffffff !important; color: #0f172a !important; font-size: 12px !important; font-weight: 700 !important; cursor: pointer; }
+.wcmd-copy:hover, .wcmd-qr-btn:hover { border-color: var(--wcmd-theme-color) !important; color: var(--wcmd-theme-color) !important; }
+#wcmd-qr-display { text-align: center; margin-top: 12px; }
+#wcmd-qr-img { border: 1px solid #e2e8f0; padding: 8px; border-radius: 12px; background: #fff; }
+.wcmd-ok { color: #166534; background: #dcfce7; padding: 9px 12px; border-radius: 8px; font-size: 13.5px; font-weight: 600; }
+.wcmd-err { color: #991b1b; background: #fee2e2; padding: 9px 12px; border-radius: 8px; font-size: 13.5px; font-weight: 600; }

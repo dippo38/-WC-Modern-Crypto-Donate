@@ -1,0 +1,256 @@
+# WC Modern Crypto Donate translation template.
+# Copyright (C) 2026 DIPPO
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: WC Modern Crypto Donate 1.1.0\n"
+"POT-Creation-Date: 2026-12-29 18:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Support this module"
+msgstr ""
+
+msgid "Donations & Crypto"
+msgstr ""
+
+msgid "Address copied to clipboard!"
+msgstr ""
+
+msgid "The payment request failed. Please try again."
+msgstr ""
+
+msgid "Donation Button"
+msgstr ""
+
+msgid "Display the crypto/card donation button on this product."
+msgstr ""
+
+msgid "Invalid donation amount."
+msgstr ""
+
+msgid "Please enter a valid email address."
+msgstr ""
+
+msgid "The selected card payment method is unavailable. Check your WooCommerce payment settings."
+msgstr ""
+
+msgid "Module Support Donation"
+msgstr ""
+
+msgid "The donation product could not be created."
+msgstr ""
+
+msgid "The donation order could not be created. Please try again."
+msgstr ""
+
+msgid "Donor"
+msgstr ""
+
+msgid "The payment provider could not start the payment."
+msgstr ""
+
+msgid "The card payment could not be started. Please try again or contact the store."
+msgstr ""
+
+msgid "Permission denied."
+msgstr ""
+
+msgid "Card payment gateway is not configured or inactive."
+msgstr ""
+
+msgid "No cryptocurrency wallet address configured."
+msgstr ""
+
+#, php-format
+msgid "Connection successful! Card gateway active and %d crypto wallet(s) ready."
+msgstr ""
+
+msgid "Support this module"
+msgstr ""
+
+msgid "Support Development"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Credit Card"
+msgstr ""
+
+msgid "Crypto"
+msgstr ""
+
+msgid "Email address"
+msgstr ""
+
+msgid "Pay with Card"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "QR"
+msgstr ""
+
+msgid "Wallet QR Code"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Payment"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Modern Donation & Crypto Settings"
+msgstr ""
+
+msgid "Use the shortcode [wc_modern_donate] or enable the checkbox on any WooCommerce product."
+msgstr ""
+
+msgid "Settings sections"
+msgstr ""
+
+msgid "Modal & Trigger Button"
+msgstr ""
+
+msgid "Default Multilingual Golden SVG Button:"
+msgstr ""
+
+msgid "Modal title"
+msgstr ""
+
+msgid "Button label"
+msgstr ""
+
+msgid "Custom button image (optional)"
+msgstr ""
+
+msgid "Choose image"
+msgstr ""
+
+msgid "Button image preview"
+msgstr ""
+
+msgid "Modal & Button Colors"
+msgstr ""
+
+msgid "Modal header background"
+msgstr ""
+
+msgid "Modal header text"
+msgstr ""
+
+msgid "Modal background"
+msgstr ""
+
+msgid "Modal text"
+msgstr ""
+
+msgid "Button background"
+msgstr ""
+
+msgid "Button text"
+msgstr ""
+
+msgid "Payment button background"
+msgstr ""
+
+msgid "Payment button text"
+msgstr ""
+
+msgid "Hover"
+msgstr ""
+
+msgid "Focus"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "WooCommerce Card Gateway & Amounts"
+msgstr ""
+
+msgid "Preset donation amounts"
+msgstr ""
+
+msgid "WooCommerce card gateway"
+msgstr ""
+
+msgid "Auto-detect active gateway (e.g. Stancer, Stripe)"
+msgstr ""
+
+msgid "Cryptocurrency Wallets (Official Icons)"
+msgstr ""
+
+msgid "wallet address"
+msgstr ""
+
+msgid "Test Connection"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "SOLUTIONS ERP & WEB"
+msgstr ""
+
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+msgid "100% Free · License GNU GPL v3"
+msgstr ""
+
+msgid "WC Modern Crypto Donate — Card & Cryptocurrency Donations for WooCommerce"
+msgstr ""
+
+msgid "Add a modern, customizable donation modal to your WordPress or WooCommerce site with instant credit card checkout (Stancer, Stripe, PayPal) and up to 8 official cryptocurrencies (BTC, ETH, SOL, USDT, USDC, BNB, XRP, LTC) with one-click copy and QR codes."
+msgstr ""
+
+msgid "Publisher:"
+msgstr ""
+
+msgid "Compatibility:"
+msgstr ""
+
+msgid "Shortcodes, Status & Product Integration"
+msgstr ""
+
+msgid "Donation Button Shortcode"
+msgstr ""
+
+msgid "Active Card Gateway"
+msgstr ""
+
+msgid "Auto-detect active WooCommerce gateway"
+msgstr ""
+
+msgid "Configured Crypto Wallets"
+msgstr ""
+
+msgid "WooCommerce Product Option"
+msgstr ""
+
+msgid "Product Data > General > Donation Button checkbox"
+msgstr ""
+
+msgid "Changelog"
+msgstr ""
+
+msgid "December 2026"
+msgstr ""
+
+msgid "Visual & UX Modernization:"
+msgstr ""
+
+msgid "Added default multilingual golden-yellow radial SVG donation button, official vector SVG icons for all 8 cryptocurrencies, modern SaaS admin & modal UI, and automatic WooCommerce card gateway fallback."
+msgstr ""
+
+msgid "Added per-product Donation Button checkbox in WooCommerce, customizable button label and modal title, and Loco Translate compatibility."
+msgstr ""
